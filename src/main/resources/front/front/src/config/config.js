@@ -1,6 +1,6 @@
 export default {
-	baseUrl: 'http://localhost:8080/springbootf405v72a/',
-	name: '/springbootf405v72a',
+	baseUrl: 'http://localhost:8080/caigouliuchengguanli/',
+	name: '/caigouliuchengguanli',
 	indexNav: [
 		{
 			name: '物资信息',

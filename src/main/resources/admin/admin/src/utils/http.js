@@ -6,7 +6,7 @@ import {Message} from 'element-ui'
 const http = axios.create({
 	timeout: 1000 * 86400,
 	withCredentials: true,
-	baseURL: '/springbootf405v72a',
+	baseURL: '/caigouliuchengguanli',
 	headers: {
 		'Content-Type': 'application/json; charset=utf-8'
 	}

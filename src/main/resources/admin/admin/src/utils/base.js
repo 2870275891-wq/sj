@@ -1,10 +1,10 @@
 const base = {
     get() {
         return {
-            url : "http://localhost:8080/springbootf405v72a/",
-            name: "springbootf405v72a",
+            url : "http://localhost:8080/caigouliuchengguanli/",
+            name: "caigouliuchengguanli",
             // 退出到首页链接
-            indexUrl: 'http://localhost:8080/springbootf405v72a/front/dist/index.html'
+            indexUrl: 'http://localhost:8080/caigouliuchengguanli/front/dist/index.html'
         };
     },
     getProjectName(){

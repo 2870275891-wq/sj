@@ -1,6 +1,6 @@
 -- MySQL dump 10.13  Distrib 5.7.31, for Linux (x86_64)
 --
--- Host: localhost    Database: springbootf405v72a
+-- Host: localhost    Database: caigouliuchengguanli
 -- ------------------------------------------------------
 -- Server version	5.7.31
 
@@ -16,14 +16,14 @@
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 --
--- Current Database: `springbootf405v72a`
+-- Current Database: `caigouliuchengguanli`
 --
 
-/*!40000 DROP DATABASE IF EXISTS `springbootf405v72a`*/;
+/*!40000 DROP DATABASE IF EXISTS `caigouliuchengguanli`*/;
 
-CREATE DATABASE /*!32312 IF NOT EXISTS*/ `springbootf405v72a` /*!40100 DEFAULT CHARACTER SET utf8mb4 */;
+CREATE DATABASE /*!32312 IF NOT EXISTS*/ `caigouliuchengguanli` /*!40100 DEFAULT CHARACTER SET utf8mb4 */;
 
-USE `springbootf405v72a`;
+USE `caigouliuchengguanli`;
 
 --
 -- Table structure for table `caigoudingdan`

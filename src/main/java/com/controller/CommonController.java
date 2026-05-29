@@ -254,7 +254,7 @@ public class CommonController{
         try {
             Runtime runtime = Runtime.getRuntime();
             String path = "D:\\yeyeye\\mysql5.7\\mysql5.7\\bin";
-            String cmd = "mysqldump -h127.0.0.1 -uroot -P3307 -p123456 springbootf405v72a";
+            String cmd = "mysqldump -h127.0.0.1 -uroot -P3307 -p123456 caigouliuchengguanli";
             cmd = path +"/" + cmd;
             Process process = runtime.exec(cmd);
             ByteArrayOutputStream output = new ByteArrayOutputStream();

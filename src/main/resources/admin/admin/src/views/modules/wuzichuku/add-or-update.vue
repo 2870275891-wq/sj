@@ -325,7 +325,7 @@
 						this.ruleForm = data.data;
 						//解决前台上传图片后台不显示的问题
 						let reg=new RegExp('../../../upload','g')//g代表全部
-						this.ruleForm.chukuxiangqing = this.ruleForm.chukuxiangqing.replace(reg,'../../../springbootf405v72a/upload');
+						this.ruleForm.chukuxiangqing = this.ruleForm.chukuxiangqing.replace(reg,'../../../caigouliuchengguanli/upload');
 					} else {
 						this.$message.error(data.msg);
 					}
