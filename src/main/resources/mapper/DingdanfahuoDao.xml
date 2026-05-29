@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.DingdanfahuoDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.DingdanfahuoEntity" id="dingdanfahuoMap">
+        <result property="wuzimingcheng" column="wuzimingcheng"/>
+        <result property="wuzitupian" column="wuzitupian"/>
+        <result property="wuzifenlei" column="wuzifenlei"/>
+        <result property="fahuoshuliang" column="fahuoshuliang"/>
+        <result property="fahuoshijian" column="fahuoshijian"/>
+        <result property="fahuoxiangqing" column="fahuoxiangqing"/>
+        <result property="fahuobeizhu" column="fahuobeizhu"/>
+        <result property="jinglizhanghao" column="jinglizhanghao"/>
+        <result property="jinglixingming" column="jinglixingming"/>
+        <result property="zhanghao" column="zhanghao"/>
+        <result property="xingming" column="xingming"/>
+        <result property="gongyingshangzhanghao" column="gongyingshangzhanghao"/>
+        <result property="gongyingshangmingcheng" column="gongyingshangmingcheng"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.DingdanfahuoVO" >
+		SELECT * FROM dingdanfahuo  dingdanfahuo         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.DingdanfahuoVO" >
+		SELECT  dingdanfahuo.* FROM dingdanfahuo  dingdanfahuo 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.DingdanfahuoView" >
+
+		SELECT  dingdanfahuo.* FROM dingdanfahuo  dingdanfahuo 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.DingdanfahuoView" >
+		SELECT * FROM dingdanfahuo  dingdanfahuo <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectValue" resultType="map" >
+        SELECT ${params.xColumn}, ROUND(sum(${params.yColumn}),1) total FROM dingdanfahuo
+        <where> 1=1 ${ew.sqlSegment}</where>
+        group by ${params.xColumn}
+    </select>
+
+
+</mapper>
